@@ -1,16 +1,51 @@
-## Hi there 👋
+# 👋 Hello there! I'm Zatho0
 
-<!--
-**Zatho0/Zatho0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! 🚀  
+I’m a passionate developer always exploring new technologies and building fun, creative projects.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+
+- 💻 I code mainly in **JavaScript** and **Python**
+- 🎯 I enjoy building interactive web projects
+- 📚 Always learning and improving my skills
+- 🤝 Open to collaboration and new challenges
+
+---
+
+## 🛠️ Skills & Tech Stack
+
+Here are some of the technologies I work with:
+
+| Front‑end         | Back‑end     | Tools & Platforms     |
+|------------------|--------------|------------------------|
+| HTML & CSS       | Node.js      | Git & GitHub           |
+| React.js         | Python       | VS Code                |
+| JavaScript       | REST APIs    | NPM                    |
+
+---
+
+## 🌟 Featured Projects
+
+Here are some projects I’m proud of:
+
+- **Tic‑Tac‑Toe** – 🎮 Classic game built with JavaScript  
+- **Portfolio** – 📘 My Portfolio project  
+- **Website‑Au‑Petit‑Reflexo** – 💼 Full site built in React.js ans Tailwind 
+- **Cinema‑Project** – 🎬 A movie app built with modern tools
+
+
+---
+
+## 📫 Contact Me
+
+Feel free to connect with me:
+
+- 🌐 Personal site / portfolio: https://portfolio-thomas-lovat.vercel.app
+- 💼 LinkedIn: https://www.linkedin.com/in/thomas-reix/  
+- ✉️ Email: thom.reix4@outlook.com
+
+---
+
+✨ Thanks for visiting my GitHub profile! Don’t hesitate to explore my projects and reach out 😊
